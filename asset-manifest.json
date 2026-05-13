@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/album-bebe/static/css/main.fb7c09e0.css",
+    "main.js": "/album-bebe/static/js/main.f2d955ef.js",
+    "static/js/453.fe387f7b.chunk.js": "/album-bebe/static/js/453.fe387f7b.chunk.js",
+    "index.html": "/album-bebe/index.html",
+    "main.fb7c09e0.css.map": "/album-bebe/static/css/main.fb7c09e0.css.map",
+    "main.f2d955ef.js.map": "/album-bebe/static/js/main.f2d955ef.js.map",
+    "453.fe387f7b.chunk.js.map": "/album-bebe/static/js/453.fe387f7b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fb7c09e0.css",
+    "static/js/main.f2d955ef.js"
+  ]
+}
